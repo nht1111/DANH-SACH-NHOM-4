@@ -1,0 +1,50 @@
+<table border="1" style="width: 100%;  border-collapse: collapse; text-align: center;">
+        <caption id="khoihoc"><b>DANH SÁCH MÔN HỌC ĐÃ CHỌN</b></caption>
+        
+        <tr style="background-color: lightgray; ">
+            <th >STT</th>
+            <th>Họ và tên</th>
+            <th>Môn học tự chọn</th>
+        </tr>
+        
+        <tr>
+            <td>1</td>
+            <td>Ngọc Hân</td>
+            <td>Lý Anh</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Ngân Huỳnh</td>
+            <td>Lý Anh</td>
+        </tr>
+         <tr>
+            <td>3</td>
+            <td>Thanh Phong</td>
+            <td>Lý Sử</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Hữu Toàn</td>
+            <td>Lý Anh</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Đăng Khoa</td>
+            <td>Lý Anh</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Trọng Nhân</td>
+            <td>Lý Anh</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Anh Kiệt</td>
+            <td>Lý Hóa</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>Hồng Chinh</td>
+            <td>Lý Sử</td>
+        </tr>
+    </table>
