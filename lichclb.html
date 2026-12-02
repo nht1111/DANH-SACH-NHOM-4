@@ -60,7 +60,85 @@
             </tr>
         </tbody>
     </table>
-    <p class="quay-lai">
+</body>
+    <head>
+    <title>Biểu mẫu đăng ký sở thích</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 24px;
+        }
+        h2 {
+            text-align: center;
+        }
+        .form-box {
+            width: 80%;
+            margin: 20px auto;
+            border: 1px solid #333;
+            padding: 20px;
+        }
+        .nhom-muc {
+            margin-bottom: 16px;
+        }
+        .nhan-chinh {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+        input[type="text"],
+        input[type="date"] {
+            width: 60%;
+            padding: 8px;
+            border: 1px solid #666;
+        }
+        .ds-sothich label {
+            display: inline-block;
+            margin-right: 16px;
+            margin-bottom: 6px;
+            font-weight: normal;
+        }
+        button {
+            padding: 8px 16px;
+            margin-right: 8px;
+            cursor: pointer;
+        }
+        .quay-lai {
+            width: 80%;
+            margin: 16px auto;
+        }
+    </style>
+</head>
+<body>
+    <h2>BIỂU MẪU THÔNG TIN &amp; SỞ THÍCH</h2>
+
+    <form class="form-box" action="#" method="post">
+        <div class="nhom-muc">
+            <label class="nhan-chinh" for="hoten">Họ và tên:</label>
+            <input type="text" id="hoten" name="hoten" placeholder="Nhập họ và tên" required>
+        </div>
+
+        <div class="nhom-muc">
+            <label class="nhan-chinh" for="ngaythang">Ngày tháng:</label>
+            <input type="date" id="ngaythang" name="ngaythang" required>
+        </div>
+
+        <div class="nhom-muc">
+            <span class="nhan-chinh">Chọn sở thích:</span>
+            <div class="ds-sothich">
+                <label><input type="checkbox" name="sothich" value="Bóng rổ"> Bóng rổ</label>
+                <label><input type="checkbox" name="sothich" value="Bóng đá"> Bóng đá</label>
+                <label><input type="checkbox" name="sothich" value="Cầu lông"> Cầu lông</label>
+                <label><input type="checkbox" name="sothich" value="Nhiếp ảnh"> Nhiếp ảnh</label>
+                <label><input type="checkbox" name="sothich" value="Đọc sách"> Đọc sách</label>
+            </div>
+        </div>
+
+        <div>
+            <button type="submit">Gửi thông tin</button>
+            <button type="reset">Nhập lại</button>
+        </div>
+    </form>
+</body>
         <a href="page2.html">Quay lại</a> <br>
         <a href="index.html">Trang đầu</a>
     </p>
